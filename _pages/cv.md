@@ -7,7 +7,7 @@ redirect_from:
   - /resume
 ---
 
-[Download my CV (PDF)](files/brewer-cv.pdf)
+[Download my CV (PDF)]({{ site.baseurl }}/files/brewer-cv.pdf)
 
 {% include base_path %}
 
