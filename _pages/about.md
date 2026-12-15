@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 
 header:
-  overlay_image: "5261b717-ab0c-4c69-9fb2-b8fec4204401.jpeg"
+  overlay_image: "Homepage_image.jpg"
   overlay_filter: 0.35
-  caption: "Eastern Sierra site with the best collecting buddy"
+  caption: "Eastern Sierra site"
 ---
 
 Emily's research career began in high school, when she spent a summer at the University of Michigan's Radiology Lab investigating targeted angiogenesis. Although she ultimately chose not to pursue the biomedical path, she fell in love with the research process itself and has followed it ever since.

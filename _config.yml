@@ -23,7 +23,7 @@ repository               : "embrewer54/academic-website"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Headshot(1).jpg"
+  avatar           : "Headshot(2).jpg"
   name             : "Emily Brewer"
   pronouns         : "she/her"  
   bio              : "PhD student Ecology, Evolution, and Conservation Biology"

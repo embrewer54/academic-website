@@ -14,11 +14,10 @@ main:
   - title: "Research"
     url: /research/    
 
-  - title: "Professional Activies"
-    url: /teaching/    
-    
-  - title: "Personal"
-    url: /personal/
   - title: "CV"
     url: /cv/
+    
+  - title: "Gallery"
+    url: /gallery/
+
 
